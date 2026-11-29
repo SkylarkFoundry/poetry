@@ -11,6 +11,21 @@
     },
     "items": [
         {
+            "id": "https://words.skylarkfoundry.com/stranger-in-the-mirror.html",
+            "url": "https://words.skylarkfoundry.com/stranger-in-the-mirror.html",
+            "title": "Stranger in the Mirror",
+            "summary": "At the top of the small hill she saw the lines of&hellip;",
+            "content_html": "<div class=\"align-center\">At the top of the small hill </div>\n<div class=\"align-center\">she saw the lines of stream and hedge </div>\n<div class=\"align-center\">laid out with supernatural skill </div>\n<div class=\"align-center\">she was on a chessboard’s edge </div>\n<div class=\"align-center\"> </div>\n<div class=\"align-center\">The Red Queen said how to move</div>\n<div class=\"align-center\">from square to square until the end</div>\n<div class=\"align-center\">she had been given so much to prove</div>\n<div class=\"align-center\">soon a Gnat became her friend</div>\n<div class=\"align-center\"> </div>\n<div class=\"align-center\">After time, she meets two twins</div>\n<div class=\"align-center\">and Tweedledee,  a poem recites</div>\n<div class=\"align-center\">while Tweedledum just stands by and grins</div>\n<div class=\"align-center\">then demands of her insights</div>\n<div class=\"align-center\"> </div>\n<div class=\"align-center\">In a shop she buys an egg</div>\n<div class=\"align-center\">that grows upon an upper shelf</div>\n<div class=\"align-center\">then Humpty Dumpty her name did beg</div>\n<div class=\"align-center\">as he explores her true self</div>\n<div class=\"align-center\"> </div>\n<div class=\"align-center\">Alice thought how strange her world</div>\n<div class=\"align-center\">but stranger still this mirrored one</div>\n<div class=\"align-center\">then so much shaking and waking whirled</div>\n<div class=\"align-center\">she awoke her dream was done</div>",
+            "image": "https://words.skylarkfoundry.com/media/posts/32/2a837c19-6fea-4715-ac89-40efc258b391_1600x1173.webp",
+            "author": {
+                "name": "Kevin Kwilinski"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-29T18:32:38-05:00",
+            "date_modified": "2026-11-29T18:32:38-05:00"
+        },
+        {
             "id": "https://words.skylarkfoundry.com/scale.html",
             "url": "https://words.skylarkfoundry.com/scale.html",
             "title": "Scale",
@@ -144,21 +159,6 @@
             ],
             "date_published": "2026-09-28T21:01:59-04:00",
             "date_modified": "2026-10-04T17:20:33-04:00"
-        },
-        {
-            "id": "https://words.skylarkfoundry.com/autumn.html",
-            "url": "https://words.skylarkfoundry.com/autumn.html",
-            "title": "Autumn",
-            "summary": "I looked out for you, but frost covered my window. Summer, did&hellip;",
-            "content_html": "<p class=\"align-center\">I looked out for you,<br>but frost covered my window.<br>Summer, did you leave?</p>",
-            "image": "https://words.skylarkfoundry.com/media/posts/22/frosted-window-with-detailed-ice-patterns-overlooking-autumn-forest-in-soft-focus-light-free-photo.jpg",
-            "author": {
-                "name": "Kevin Kwilinski"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-09-28T20:58:51-04:00",
-            "date_modified": "2026-09-28T21:00:11-04:00"
         }
     ]
 }

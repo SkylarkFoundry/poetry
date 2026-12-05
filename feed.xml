@@ -3,12 +3,47 @@
     <title>words.skylarkfoundry.com</title>
     <link href="https://words.skylarkfoundry.com/feed.xml" rel="self" />
     <link href="https://words.skylarkfoundry.com" />
-    <updated>2026-12-02T08:32:38-05:00</updated>
+    <updated>2026-12-05T13:32:35-05:00</updated>
     <author>
         <name>Kevin Kwilinski</name>
     </author>
     <id>https://words.skylarkfoundry.com</id>
 
+    <entry>
+        <title>The Christmas Tree</title>
+        <author>
+            <name>Kevin Kwilinski</name>
+        </author>
+        <link href="https://words.skylarkfoundry.com/the-christmas-tree.html"/>
+        <id>https://words.skylarkfoundry.com/the-christmas-tree.html</id>
+        <media:content url="https://words.skylarkfoundry.com/media/posts/34/images-8.jpeg" medium="image" />
+
+        <updated>2026-12-05T13:32:35-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://words.skylarkfoundry.com/media/posts/34/images-8.jpeg" alt="" />
+                    The Christmas Tree * Pine scent fills the cold air. Dad cuts&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://words.skylarkfoundry.com/media/posts/34/images-8.jpeg" class="type:primaryImage" alt="" /></p>
+                <h2 class="align-center">The Christmas Tree<br><br></h2>
+<div class="align-center">*</div>
+<div class="align-center">Pine</div>
+<div class="align-center">scent fills</div>
+<div class="align-center">the cold air.</div>
+<div class="align-center">Dad cuts our pick,</div>
+<div class="align-center">then we strap it down</div>
+<div class="align-center">on mom’s old Camry car.</div>
+<div class="align-center">Standing in our living room,</div>
+<div class="align-center">we hang shiny bulbs and tinsel</div>
+<div class="align-center">while that balsam odor fills my nose.</div>
+<div class="align-center">|      |</div>
+<div class="align-center">|      |<br><br><br></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Baring his Sole</title>
         <author>
@@ -346,35 +381,6 @@
 <div class="align-center">Trumping up their Super cure,</div>
 <div class="align-center">they hawk salvation.</div>
 <div> </div>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>My First Job</title>
-        <author>
-            <name>Kevin Kwilinski</name>
-        </author>
-        <link href="https://words.skylarkfoundry.com/my-deaf-mom.html"/>
-        <id>https://words.skylarkfoundry.com/my-deaf-mom.html</id>
-        <media:content url="https://words.skylarkfoundry.com/media/posts/24/signlanguage.jpg" medium="image" />
-
-        <updated>2026-09-28T21:13:36-04:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://words.skylarkfoundry.com/media/posts/24/signlanguage.jpg" alt="" />
-                    She lived her life with an immature desire. Dancing and singing, her&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://words.skylarkfoundry.com/media/posts/24/signlanguage.jpg" class="type:primaryImage" alt="" /></p>
-                <div class="align-center">She lived her life with an immature desire.<br>Dancing and singing, her face lit a room.<br>But like a firecracker before the boom,<br>many often held their breath while by her.</div>
-<div class="align-center"> </div>
-<div class="align-center">I remember once, while near that line of fire,<br>I blushed, a boy of five, from her strong fume.<br>Her lips spewing forth in an obscene plume,<br>while she alone would not hear the deafening ire.</div>
-<div class="align-center"> </div>
-<div class="align-center">Then I’d relay the circumspect reply,<br>from a confused face speaking through her child,<br>as my mother lit a fresh cigarette.</div>
-<div class="align-center"> </div>
-<div class="align-center">Rewinding the tape with her careful eye,<br>she watched me imitate the words which riled,<br>never showing me a small sign of regret.</div>
             ]]>
         </content>
     </entry>

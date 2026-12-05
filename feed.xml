@@ -3,12 +3,52 @@
     <title>words.skylarkfoundry.com</title>
     <link href="https://words.skylarkfoundry.com/feed.xml" rel="self" />
     <link href="https://words.skylarkfoundry.com" />
-    <updated>2026-12-05T13:34:06-05:00</updated>
+    <updated>2026-12-05T14:30:03-05:00</updated>
     <author>
         <name>Kevin Kwilinski</name>
     </author>
     <id>https://words.skylarkfoundry.com</id>
 
+    <entry>
+        <title>Coffee Shop</title>
+        <author>
+            <name>Kevin Kwilinski</name>
+        </author>
+        <link href="https://words.skylarkfoundry.com/coffee-shop.html"/>
+        <id>https://words.skylarkfoundry.com/coffee-shop.html</id>
+        <media:content url="https://words.skylarkfoundry.com/media/posts/35/heart-latte-art-stockcake.jpg" medium="image" />
+
+        <updated>2026-12-05T14:30:03-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://words.skylarkfoundry.com/media/posts/35/heart-latte-art-stockcake.jpg" alt="" />
+                    Dark and bitter, they talked over coffee for the first time in&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://words.skylarkfoundry.com/media/posts/35/heart-latte-art-stockcake.jpg" class="type:primaryImage" alt="" /></p>
+                <h2> </h2>
+<div class="align-center">Dark and bitter,</div>
+<div class="align-center">they talked over coffee</div>
+<div class="align-center">for the first time in years.</div>
+<div class="align-center">For the first time</div>
+<div class="align-center">since she left,</div>
+<div class="align-center">after he slept</div>
+<div class="align-center">with her friend</div>
+<div class="align-center">he met over coffee.</div>
+<div class="align-center">Her mocha skin,</div>
+<div class="align-center">like a hot shot</div>
+<div class="align-center">of caffeine ,</div>
+<div class="align-center">woke him</div>
+<div class="align-center">from the grind.</div>
+<div> </div>
+<div> </div>
+<div> </div>
+<div><em>*Written in response to the prompt: "Write a 44 word poem about coffee &amp; conversation."</em></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>The Christmas Tree</title>
         <author>
@@ -357,32 +397,6 @@
                 <p class="align-center">We bury today our Alleluia.<br>It is not dead,<br>but on deposit,<br>as our brother<br>who sleeps.</p>
 <p class="align-center">But we who amble on,<br>don this burlap<br>and turn our<br>face to ash,<br>in penance.</p>
 <p class="align-center"><br>This Lent more somber<br>as bombs fall,<br>as children flee,<br>while we wait<br>His return.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Prosperity Haiku</title>
-        <author>
-            <name>Kevin Kwilinski</name>
-        </author>
-        <link href="https://words.skylarkfoundry.com/prosperity-haiku.html"/>
-        <id>https://words.skylarkfoundry.com/prosperity-haiku.html</id>
-        <media:content url="https://words.skylarkfoundry.com/media/posts/25/622800025_892854293628413_4161654351183353363_n.jpg" medium="image" />
-
-        <updated>2026-09-30T06:49:38-04:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://words.skylarkfoundry.com/media/posts/25/622800025_892854293628413_4161654351183353363_n.jpg" alt="" />
-                    Billionaires plotting. Trumping up their Super cure, they hawk salvation.
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://words.skylarkfoundry.com/media/posts/25/622800025_892854293628413_4161654351183353363_n.jpg" class="type:primaryImage" alt="" /></p>
-                <div class="align-center">Billionaires plotting.</div>
-<div class="align-center">Trumping up their Super cure,</div>
-<div class="align-center">they hawk salvation.</div>
-<div> </div>
             ]]>
         </content>
     </entry>

@@ -11,6 +11,21 @@
     },
     "items": [
         {
+            "id": "https://words.skylarkfoundry.com/coffee-shop.html",
+            "url": "https://words.skylarkfoundry.com/coffee-shop.html",
+            "title": "Coffee Shop",
+            "summary": "Dark and bitter, they talked over coffee for the first time in&hellip;",
+            "content_html": "<h2> </h2>\n<div class=\"align-center\">Dark and bitter,</div>\n<div class=\"align-center\">they talked over coffee</div>\n<div class=\"align-center\">for the first time in years.</div>\n<div class=\"align-center\">For the first time</div>\n<div class=\"align-center\">since she left,</div>\n<div class=\"align-center\">after he slept</div>\n<div class=\"align-center\">with her friend</div>\n<div class=\"align-center\">he met over coffee.</div>\n<div class=\"align-center\">Her mocha skin,</div>\n<div class=\"align-center\">like a hot shot</div>\n<div class=\"align-center\">of caffeine ,</div>\n<div class=\"align-center\">woke him</div>\n<div class=\"align-center\">from the grind.</div>\n<div> </div>\n<div> </div>\n<div> </div>\n<div><em>*Written in response to the prompt: \"Write a 44 word poem about coffee &amp; conversation.\"</em></div>",
+            "image": "https://words.skylarkfoundry.com/media/posts/35/heart-latte-art-stockcake.jpg",
+            "author": {
+                "name": "Kevin Kwilinski"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-05T14:30:03-05:00",
+            "date_modified": "2026-12-05T14:30:03-05:00"
+        },
+        {
             "id": "https://words.skylarkfoundry.com/the-christmas-tree.html",
             "url": "https://words.skylarkfoundry.com/the-christmas-tree.html",
             "title": "The Christmas Tree",
@@ -144,21 +159,6 @@
             ],
             "date_published": "2026-10-04T17:27:26-04:00",
             "date_modified": "2026-10-04T18:25:44-04:00"
-        },
-        {
-            "id": "https://words.skylarkfoundry.com/prosperity-haiku.html",
-            "url": "https://words.skylarkfoundry.com/prosperity-haiku.html",
-            "title": "Prosperity Haiku",
-            "summary": "Billionaires plotting. Trumping up their Super cure, they hawk salvation.",
-            "content_html": "<div class=\"align-center\">Billionaires plotting.</div>\n<div class=\"align-center\">Trumping up their Super cure,</div>\n<div class=\"align-center\">they hawk salvation.</div>\n<div> </div>",
-            "image": "https://words.skylarkfoundry.com/media/posts/25/622800025_892854293628413_4161654351183353363_n.jpg",
-            "author": {
-                "name": "Kevin Kwilinski"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-09-30T06:49:38-04:00",
-            "date_modified": "2026-10-04T16:13:27-04:00"
         }
     ]
 }
